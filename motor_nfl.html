@@ -963,7 +963,17 @@ function renderWeek(){
    separa del pelotón. Esta tabla ordena los partidos por
    lo BARATO que sale desviarse, no por lo probable.
    ══════════════════════════════════════════════════════ */
-let poolN=2;
+/* Aciertos con los que SE GANÓ la semana en el grupo de John (20 jugadores).
+   Dato reportado por él, no estimado. Es lo que calibra cuántos desvíos
+   conviene tomar: sin esto el número de desvíos es una suposición. */
+const GANADORES={ 12:{ac:12, de:16} };   // S12: se ganó con 12 de 16 (75%)
+const POOL_JUGADORES=20;
+
+/* Desvíos por defecto: 4.
+   Calibrado con S12 (ganador 12/16). Con los rivales desviándose ~15%
+   de las veces, 4 desvíos da ~9% de ganar solo y ~21% de ganar o empatar,
+   contra 0.01% y 6.5% si marcas los 14 favoritos. */
+let poolN=4;
 function setPoolN(v){ poolN=Math.max(0,Math.min(8,parseInt(v,10)||0)); renderWeek(); }
 
 function renderPool(games){
@@ -1023,8 +1033,17 @@ function renderPool(games){
       <label>Desvíos a tomar</label>
       <input type="number" min="0" max="8" value="${poolN}" oninput="setPoolN(this.value)">
       <span style="font-size:11px;color:var(--muted)">
-        · cedes <b style="color:var(--amber)">${perdida.toFixed(2)}</b> aciertos esperados de 16</span>
+        · cedes <b style="color:var(--amber)">${perdida.toFixed(2)}</b> aciertos esperados de ${games.length}</span>
     </div>
+    ${(function(){
+      const w=GANADORES[curWeek-1];
+      if(!w) return '';
+      const meta=Math.round(w.ac/w.de*games.length);
+      return `<div class="pool-sub" style="margin:6px 0 2px">
+        La semana ${curWeek-1} se ganó con <b>${w.ac} de ${w.de}</b>
+        (${Math.round(w.ac/w.de*100)}%) · la vara de esta semana ronda
+        <b style="color:var(--amber)">${meta} de ${games.length}</b></div>`;
+    })()}
     ${muestra.map(function(c,k){
       const on=k<poolN;
       return `<div class="pool-row">
@@ -1040,8 +1059,12 @@ function renderPool(games){
       </div>`;}).join('')}
     <div class="pool-note">El costo es cuántos aciertos esperados cedes al voltear ese pick.
       Un desvío de −0.05 es casi gratis; uno de −0.60 te sale caro.
-      Con pools chicos (10-20) bastan 1-2 desvíos; con pools grandes conviene 3-4,
-      porque necesitas separarte de más gente.</div>`;
+      <br><b>Calibrado con el grupo de ${POOL_JUGADORES} jugadores:</b> el que gana la semana
+      acierta ~75%, muy por encima del 65% que acierta el modelo. Esa diferencia es suerte,
+      no pericia: el ganador es el más afortunado de ${POOL_JUGADORES}, no el que mejor sabe.
+      Por eso conviene comprar varianza barata. Con 0 desvíos ganas o empatas el 6% de las
+      semanas; con 4, el 21%. El precio es bajar de 9.2 a 8.8 aciertos esperados —aciertos
+      que no pagan nada si otro saca más.</div>`;
 }
 
 /* Desempate: total de puntos del ÚLTIMO partido de la semana */
