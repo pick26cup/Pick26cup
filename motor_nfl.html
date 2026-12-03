@@ -2329,16 +2329,16 @@ W13_SCHEDULE.forEach(function(g){weekGames[13].push(g);});
 /* Líneas Semana 13 — recogidas el 3-dic-2026 */
 const MARKET_W13={
   'KC@LAR' :{sp:  2.0, ou:43.5},   // Kansas City favorita de visita
-  'CIN@CLE':{sp:  7.5, ou:44.5},   // Cincinnati favorita de visita
+  'CIN@CLE':{sp:  7.5, ou:44.5, alerta:{txt:'Deshaun Watson FUERA la temporada · Sanders de titular', team:'CLE', tipo:'baja'}},
   'DET@ATL':{sp:  5.0, ou:53.0},   // Detroit favorita de visita
-  'GB@NO'  :{sp:  6.5, ou:45.5},   // Green Bay favorita de visita
-  'JAX@CHI':{sp: -3.0, ou:47.5},
-  'LAC@TB' :{sp: -6.5, ou:40.5},
-  'SF@NYG' :{sp:  5.5, ou:46.5},   // San Francisco favorita de visita
+  'GB@NO'  :{sp:  6.5, ou:45.5, alerta:{txt:'Tyler Shough (hombro) fuera semanas · arranca Rattler', team:'NO', tipo:'baja'}},
+  'JAX@CHI':{sp: -3.0, ou:47.5, alerta:{txt:'Caleb Williams (abdomen) sin definir · se espera que juegue', team:'CHI', tipo:'baja'}},
+  'LAC@TB' :{sp: -6.5, ou:40.5, alerta:{txt:'Justin Herbert FUERA · protocolo de conmoción', team:'LAC', tipo:'baja'}},
+  'SF@NYG' :{sp:  5.5, ou:46.5, alerta:{txt:'Brock Purdy (tobillo) sin definir', team:'SF', tipo:'baja'}},
   'WAS@TEN':{sp:  5.5, ou:48.5},   // Washington favorita de visita
   'MIA@DEN':{sp:-15.5, ou:36.5},   // total más bajo de la semana
-  'PHI@ARI':{sp:  3.5, ou:38.5},   // Philadelphia favorita de visita
-  'BUF@NE' :{sp: 10.5, ou:43.5},   // Buffalo favorita de visita
+  'PHI@ARI':{sp:  3.5, ou:38.5, alerta:{txt:'Carson Beck (QB ARI) FUERA · espalda', team:'ARI', tipo:'baja'}},
+  'BUF@NE' :{sp: 10.5, ou:43.5, alerta:{txt:'Drake Maye FUERA 6+ semanas · peroné', team:'NE', tipo:'baja'}},
   'CAR@MIN':{sp: -5.5, ou:42.5},
   'HOU@PIT':{sp:  2.5, ou:41.5},   // Houston favorita de visita
   'DAL@SEA':{sp: -6.5, ou:51.0},
@@ -2354,17 +2354,17 @@ const W13_PICKS=[
   'away',    //  4 Green Bay at New Orleans    -> Green Bay
   'away',    //  5 Jacksonville at Chicago     -> JACKSONVILLE   (desvío)
   'home',    //  6 LA Chargers at Tampa Bay    -> Tampa Bay
-  'away',    //  7 San Francisco at NY Giants  -> San Francisco
+  'home',    //  7 San Francisco at NY Giants  -> NY GIANTS      (desvío)
   'away',    //  8 Washington at Tennessee     -> Washington
   'home',    //  9 Miami at Denver             -> Denver
-  'home',    // 10 Philadelphia at Arizona     -> ARIZONA        (desvío)
+  'away',    // 10 Philadelphia at Arizona     -> Philadelphia
   'away',    // 11 Buffalo at New England      -> Buffalo
   'home',    // 12 Carolina at Minnesota       -> Minnesota
   'home',    // 13 Houston at Pittsburgh       -> PITTSBURGH     (desvío)
   'home',    // 14 Dallas at Seattle           -> Seattle
 ];
 W13_PICKS.forEach(function(p,i){ weekPicks[13][i]=p; });
-tbUser[13]=51;         // desempate Dallas at Seattle
+tbUser[13]=56;         // desempate Dallas at Seattle
 
 /* Arranca en la Semana 13 */
 curWeek=13;
@@ -2476,6 +2476,12 @@ const H2H={
     tot:[49,62,43,30,56],
     det:['2024 TB 26-23 (TC)','dic-24 TB 48-14','dic-25 CAR 23-20',
          'ene-26 TB 16-14','oct-26 TB 43-13'],
+  },
+  'DAL@SEA':{
+    desc:'5 enfrentamientos 2017-2023 · Seattle 3-2 · totales al alza',
+    tot:[33,37,46,69,76],
+    det:['dic-17 SEA 21-12','sep-18 SEA 24-13','ene-19 DAL 24-22',
+         'sep-20 SEA 38-31','nov-23 DAL 41-35'],
   },
 };
 
