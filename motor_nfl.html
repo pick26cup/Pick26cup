@@ -526,45 +526,45 @@ select.team-sel:focus{outline:none;border-color:var(--amber)}
    ══════════════════════════════════════════════════════ */
 const TEAMS_NFL=[
   // AFC East — calibrado temporada 2025-26
-  {c:'BUF',s:'Bills',     p:'Buffalo',     n:'Buffalo Bills',      conf:'AFC',div:'AFC East', elo:1684}, // seed 6 AFC · 12-5
-  {c:'MIA',s:'Dolphins',  p:'Miami',  n:'Miami Dolphins',     conf:'AFC',div:'AFC East', elo:1343}, // no playoffs
-  {c:'NE', s:'Patriots',  p:'New England',  n:'New England Patriots',conf:'AFC',div:'AFC East',elo:1576}, // seed 2 AFC · 14-3 · SB LX finalista
-  {c:'NYJ',s:'Jets',      p:'NY Jets',      n:'New York Jets',      conf:'AFC',div:'AFC East', elo:1404}, // no playoffs
+  {c:'BUF',s:'Bills',     p:'Buffalo',     n:'Buffalo Bills',      conf:'AFC',div:'AFC East', elo:1671}, // 2026: 10-2
+  {c:'MIA',s:'Dolphins',  p:'Miami',  n:'Miami Dolphins',     conf:'AFC',div:'AFC East', elo:1333}, // 2026: 1-11
+  {c:'NE', s:'Patriots',  p:'New England',  n:'New England Patriots',conf:'AFC',div:'AFC East',elo:1589}, // 2026: 7-5
+  {c:'NYJ',s:'Jets',      p:'NY Jets',      n:'New York Jets',      conf:'AFC',div:'AFC East', elo:1404}, // 2026: 4-8
   // AFC North
-  {c:'BAL',s:'Ravens',    p:'Baltimore',    n:'Baltimore Ravens',   conf:'AFC',div:'AFC North',elo:1433}, // no playoffs
-  {c:'CIN',s:'Bengals',   p:'Cincinnati',   n:'Cincinnati Bengals', conf:'AFC',div:'AFC North',elo:1608}, // no playoffs
-  {c:'CLE',s:'Browns',    p:'Cleveland',    n:'Cleveland Browns',   conf:'AFC',div:'AFC North',elo:1430}, // no playoffs
-  {c:'PIT',s:'Steelers',  p:'Pittsburgh',  n:'Pittsburgh Steelers',conf:'AFC',div:'AFC North',elo:1571}, // seed 4 AFC · 10-7
+  {c:'BAL',s:'Ravens',    p:'Baltimore',    n:'Baltimore Ravens',   conf:'AFC',div:'AFC North',elo:1433}, // 2026: 4-8
+  {c:'CIN',s:'Bengals',   p:'Cincinnati',   n:'Cincinnati Bengals', conf:'AFC',div:'AFC North',elo:1571}, // 2026: 8-4
+  {c:'CLE',s:'Browns',    p:'Cleveland',    n:'Cleveland Browns',   conf:'AFC',div:'AFC North',elo:1467}, // 2026: 7-5
+  {c:'PIT',s:'Steelers',  p:'Pittsburgh',  n:'Pittsburgh Steelers',conf:'AFC',div:'AFC North',elo:1581}, // 2026: 8-4
   // AFC South
-  {c:'HOU',s:'Texans',    p:'Houston',    n:'Houston Texans',     conf:'AFC',div:'AFC South',elo:1530}, // seed 5 AFC · 12-5
-  {c:'IND',s:'Colts',     p:'Indianapolis',     n:'Indianapolis Colts', conf:'AFC',div:'AFC South',elo:1360}, // no playoffs
-  {c:'JAX',s:'Jaguars',   p:'Jacksonville',   n:'Jacksonville Jaguars',conf:'AFC',div:'AFC South',elo:1645}, // seed 3 AFC · 13-4
-  {c:'TEN',s:'Titans',    p:'Tennessee',    n:'Tennessee Titans',   conf:'AFC',div:'AFC South',elo:1308}, // no playoffs
+  {c:'HOU',s:'Texans',    p:'Houston',    n:'Houston Texans',     conf:'AFC',div:'AFC South',elo:1520}, // 2026: 5-7
+  {c:'IND',s:'Colts',     p:'Indianapolis',     n:'Indianapolis Colts', conf:'AFC',div:'AFC South',elo:1360}, // 2026: 3-9
+  {c:'JAX',s:'Jaguars',   p:'Jacksonville',   n:'Jacksonville Jaguars',conf:'AFC',div:'AFC South',elo:1621}, // 2026: 8-4
+  {c:'TEN',s:'Titans',    p:'Tennessee',    n:'Tennessee Titans',   conf:'AFC',div:'AFC South',elo:1334}, // 2026: 2-10
   // AFC West
-  {c:'DEN',s:'Broncos',   p:'Denver',   n:'Denver Broncos',     conf:'AFC',div:'AFC West', elo:1585}, // seed 1 AFC · 14-3
-  {c:'KC', s:'Chiefs',    p:'Kansas City',    n:'Kansas City Chiefs', conf:'AFC',div:'AFC West', elo:1573}, // no playoffs (caída)
-  {c:'LV', s:'Raiders',   p:'Las Vegas',   n:'Las Vegas Raiders',  conf:'AFC',div:'AFC West', elo:1436}, // no playoffs
-  {c:'LAC',s:'Chargers',  p:'LA Chargers',  n:'LA Chargers',        conf:'AFC',div:'AFC West', elo:1361}, // seed 7 AFC · 11-6
+  {c:'DEN',s:'Broncos',   p:'Denver',   n:'Denver Broncos',     conf:'AFC',div:'AFC West', elo:1595}, // 2026: 9-3
+  {c:'KC', s:'Chiefs',    p:'Kansas City',    n:'Kansas City Chiefs', conf:'AFC',div:'AFC West', elo:1600}, // 2026: 9-3
+  {c:'LV', s:'Raiders',   p:'Las Vegas',   n:'Las Vegas Raiders',  conf:'AFC',div:'AFC West', elo:1436}, // 2026: 5-7
+  {c:'LAC',s:'Chargers',  p:'LA Chargers',  n:'LA Chargers',        conf:'AFC',div:'AFC West', elo:1347}, // 2026: 1-11
   // NFC East
-  {c:'DAL',s:'Cowboys',   p:'Dallas',   n:'Dallas Cowboys',     conf:'NFC',div:'NFC East', elo:1460}, // no playoffs
-  {c:'NYG',s:'Giants',    p:'NY Giants',    n:'New York Giants',    conf:'NFC',div:'NFC East', elo:1484}, // no playoffs
-  {c:'PHI',s:'Eagles',    p:'Philadelphia',    n:'Philadelphia Eagles',conf:'NFC',div:'NFC East', elo:1423}, // seed 3 NFC · 11-6
-  {c:'WAS',s:'Commanders',p:'Washington',n:'Washington Commanders',conf:'NFC',div:'NFC East',elo:1476}, // no playoffs
+  {c:'DAL',s:'Cowboys',   p:'Dallas',   n:'Dallas Cowboys',     conf:'NFC',div:'NFC East', elo:1447}, // 2026: descansa S14
+  {c:'NYG',s:'Giants',    p:'NY Giants',    n:'New York Giants',    conf:'NFC',div:'NFC East', elo:1471}, // 2026: 7-4-1
+  {c:'PHI',s:'Eagles',    p:'Philadelphia',    n:'Philadelphia Eagles',conf:'NFC',div:'NFC East', elo:1415}, // 2026: 4-8
+  {c:'WAS',s:'Commanders',p:'Washington',n:'Washington Commanders',conf:'NFC',div:'NFC East',elo:1450}, // 2026: 5-6-1
   // NFC North
-  {c:'CHI',s:'Bears',     p:'Chicago',     n:'Chicago Bears',      conf:'NFC',div:'NFC North',elo:1658}, // seed 2 NFC · 11-6
-  {c:'DET',s:'Lions',     p:'Detroit',     n:'Detroit Lions',      conf:'NFC',div:'NFC North',elo:1596}, // no playoffs
-  {c:'GB', s:'Packers',   p:'Green Bay',   n:'Green Bay Packers',  conf:'NFC',div:'NFC North',elo:1514}, // seed 7 NFC · 9-7-1
-  {c:'MIN',s:'Vikings',   p:'Minnesota',   n:'Minnesota Vikings',  conf:'NFC',div:'NFC North',elo:1576}, // no playoffs
+  {c:'CHI',s:'Bears',     p:'Chicago',     n:'Chicago Bears',      conf:'NFC',div:'NFC North',elo:1682}, // 2026: 10-2
+  {c:'DET',s:'Lions',     p:'Detroit',     n:'Detroit Lions',      conf:'NFC',div:'NFC North',elo:1608}, // 2026: 9-3
+  {c:'GB', s:'Packers',   p:'Green Bay',   n:'Green Bay Packers',  conf:'NFC',div:'NFC North',elo:1533}, // 2026: 7-5
+  {c:'MIN',s:'Vikings',   p:'Minnesota',   n:'Minnesota Vikings',  conf:'NFC',div:'NFC North',elo:1592}, // 2026: 9-3
   // NFC South
-  {c:'ATL',s:'Falcons',   p:'Atlanta',   n:'Atlanta Falcons',    conf:'NFC',div:'NFC South',elo:1401}, // no playoffs
-  {c:'CAR',s:'Panthers',  p:'Carolina',  n:'Carolina Panthers',  conf:'NFC',div:'NFC South',elo:1494}, // seed 4 NFC · 8-9
-  {c:'NO', s:'Saints',    p:'New Orleans',    n:'New Orleans Saints', conf:'NFC',div:'NFC South',elo:1378}, // no playoffs
-  {c:'TB', s:'Buccaneers',p:'Tampa Bay',n:'Tampa Bay Buccaneers',conf:'NFC',div:'NFC South',elo:1431}, // no playoffs
+  {c:'ATL',s:'Falcons',   p:'Atlanta',   n:'Atlanta Falcons',    conf:'NFC',div:'NFC South',elo:1389}, // 2026: 3-9
+  {c:'CAR',s:'Panthers',  p:'Carolina',  n:'Carolina Panthers',  conf:'NFC',div:'NFC South',elo:1478}, // 2026: 6-6
+  {c:'NO', s:'Saints',    p:'New Orleans',    n:'New Orleans Saints', conf:'NFC',div:'NFC South',elo:1359}, // 2026: 3-9
+  {c:'TB', s:'Buccaneers',p:'Tampa Bay',n:'Tampa Bay Buccaneers',conf:'NFC',div:'NFC South',elo:1445}, // 2026: 4-8
   // NFC West
-  {c:'ARI',s:'Cardinals', p:'Arizona', n:'Arizona Cardinals',  conf:'NFC',div:'NFC West', elo:1326}, // no playoffs
-  {c:'LAR',s:'Rams',      p:'LA Rams',      n:'LA Rams',            conf:'NFC',div:'NFC West', elo:1652}, // seed 5 NFC · 12-5
-  {c:'SEA',s:'Seahawks',  p:'Seattle',  n:'Seattle Seahawks',   conf:'NFC',div:'NFC West', elo:1633}, // seed 1 NFC · 14-3 · SB LX campeón
-  {c:'SF', s:'49ers',     p:'San Francisco',     n:'San Francisco 49ers',conf:'NFC',div:'NFC West', elo:1680}, // seed 6 NFC · 12-5
+  {c:'ARI',s:'Cardinals', p:'Arizona', n:'Arizona Cardinals',  conf:'NFC',div:'NFC West', elo:1334}, // 2026: 4-9
+  {c:'LAR',s:'Rams',      p:'LA Rams',      n:'LA Rams',            conf:'NFC',div:'NFC West', elo:1625}, // 2026: 7-5
+  {c:'SEA',s:'Seahawks',  p:'Seattle',  n:'Seattle Seahawks',   conf:'NFC',div:'NFC West', elo:1646}, // 2026: 7-5
+  {c:'SF', s:'49ers',     p:'San Francisco',     n:'San Francisco 49ers',conf:'NFC',div:'NFC West', elo:1693}, // 2026: 11-1
 ];
 const ELO_BASE=JSON.parse(JSON.stringify(TEAMS_NFL.map(t=>({c:t.c,elo:t.elo}))));
 const IDX_NFL={};TEAMS_NFL.forEach((t,i)=>IDX_NFL[t.c]=i);
@@ -967,6 +967,7 @@ function renderWeek(){
    Dato reportado por él, no estimado. Es lo que calibra cuántos desvíos
    conviene tomar: sin esto el número de desvíos es una suposición. */
 const GANADORES={ 12:{ac:12, de:16} };   // S12: se ganó con 12 de 16 (75%)
+// S13 pendiente: falta el dato de con cuántos aciertos se ganó esa semana.
 const POOL_JUGADORES=20;
 
 /* Desvíos por defecto: 4.
@@ -2389,8 +2390,92 @@ const W13_PICKS=[
 W13_PICKS.forEach(function(p,i){ weekPicks[13][i]=p; });
 tbUser[13]=56;         // desempate Dallas at Seattle
 
-/* Arranca en la Semana 13 */
-curWeek=13;
+/* Resultados Semana 13 — completa (3-7 dic) · verificados uno por uno */
+const W13_RESULTS=[
+  [17,10],[10,27],[20,12],[33,20],[ 9,27],[12,20],[33,23],
+  [20,27],[10,41],[38,39],[24,26],[17,30],[10,13],[10,36],
+];
+W13_RESULTS.forEach(function(r,i){ if(r) weekRes[13][i]={v:r[0], h:r[1]}; });
+
+/* ══════════════════════════════════════════════════════
+   SEMANA 14 — 10-14 dic 2026 · 15 PARTIDOS
+   Descansan Arizona y Dallas.
+   Calendario confirmado en la página oficial de la NFL.
+   ══════════════════════════════════════════════════════ */
+const W14_SCHEDULE=[
+  {hc:'MIN',ac:'NE', ha:'a',day:'Thursday, Dec. 10',time:'8:15 pm'},
+  {hc:'TB', ac:'BAL',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'NO', ac:'CAR',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'ATL',ac:'CLE',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'TEN',ac:'DET',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'CHI',ac:'MIA',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'DEN',ac:'NYJ',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'IND',ac:'PHI',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'HOU',ac:'WAS',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'KC', ac:'CIN',ha:'a',day:'Sunday, Dec. 13',  time:'1:00 pm'},
+  {hc:'LAC',ac:'LV', ha:'a',day:'Sunday, Dec. 13',  time:'4:05 pm'},
+  {hc:'NYG',ac:'SEA',ha:'a',day:'Sunday, Dec. 13',  time:'4:25 pm'},
+  {hc:'LAR',ac:'SF', ha:'a',day:'Sunday, Dec. 13',  time:'4:25 pm'},
+  {hc:'BUF',ac:'GB', ha:'a',day:'Sunday, Dec. 13',  time:'8:20 pm'},
+  {hc:'PIT',ac:'JAX',ha:'a',day:'Monday, Dec. 14', time:'8:15 pm'},
+];
+W14_SCHEDULE.forEach(function(g){weekGames[14].push(g);});
+
+/* Líneas Semana 14 — VegasInsider, consenso al 8-dic-2026.
+   Las alertas salen del reporte oficial de lesiones de la NFL
+   y de los roundups del 7 y 8 de diciembre. */
+const MARKET_W14={
+  'MIN@NE' :{sp:  4.5, ou:39.5, alerta:{txt:'Van Ginkel FUERA la temporada (hombro) · lidera MIN con 10 capturas', team:'MIN', tipo:'baja'},
+                                 note:'NE sigue sin Drake Maye (peroné); DeVito arranca y le ganó a Buffalo'},
+  'TB@BAL' :{sp: -2.5, ou:43.5},
+  'NO@CAR' :{sp: -5.5, ou:45.5},
+  'ATL@CLE':{sp: -3.5, ou:36.5, alerta:{txt:'Michael Penix FUERA (hombro izq.) · arranca Andy Dalton, 39 años', team:'ATL', tipo:'baja'},
+                                 note:'CLE pierde a Schwesinger (tibia y peroné) por la temporada'},
+  'TEN@DET':{sp: -7.5, ou:54.5, alerta:{txt:'Sewell FUERA ~6 semanas (MCL) y Gibbs en duda (tobillo)', team:'DET', tipo:'baja'}},
+  'CHI@MIA':{sp: 16.5, ou:43.5, note:'spread más grande de la semana'},
+  'DEN@NYJ':{sp:  3.0, ou:42.5},
+  'IND@PHI':{sp: -2.5, ou:41.5},
+  'HOU@WAS':{sp:  3.0, ou:44.5, alerta:{txt:'Jayden Daniels VUELVE · resonancia limpia, planea jugar', team:'WAS', tipo:'vuelve'}},
+  'KC@CIN' :{sp:  2.5, ou:47.5},
+  'LAC@LV' :{sp: -3.0, ou:43.5, note:'LAC eliminado y despidió a su coordinador ofensivo'},
+  'NYG@SEA':{sp: -7.0, ou:40.5, note:'SEA pierde al suplente Drew Lock (codo); Darnold arranca sano'},
+  'LAR@SF' :{sp: -5.5, ou:46.5, alerta:{txt:'Davante Adams FUERA · Myles Garrett SÍ juega, según McVay', team:'LAR', tipo:'baja'},
+                                 note:'SF sin CJ West (3-4 sem.) ni Mustapha (4-6 sem.)'},
+  'BUF@GB' :{sp:  2.5, ou:49.5},
+  'PIT@JAX':{sp: -6.5, ou:39.5, alerta:{txt:'Rico Dowdle sin definir (conmoción)', team:'PIT', tipo:'baja'},
+                                 note:'JAX firmó a J.K. Dobbins; dos bajas por conmoción'},
+};
+
+/* ══════════════════════════════════════════════════════
+   PICKS SEMANA 14 — los 15 con CINCO desvíos
+   Cinco porque la semana trae muchos juegos de 55-59%,
+   donde desviarse sale barato. Con la tasa de rivales
+   calibrada (0.15), 5 desvíos da 7.8% de ganar solo y
+   17.6% de ganar o empatar, contra 0.01% y 5.4% si se
+   marcan los 15 favoritos.
+   ══════════════════════════════════════════════════════ */
+const W14_PICKS=[
+  'home',    //  1 Minnesota at New England   -> NEW ENGLAND   (desvío)
+  'away',    //  2 Tampa Bay at Baltimore     -> TAMPA BAY     (desvío)
+  'home',    //  3 New Orleans at Carolina    -> Carolina
+  'home',    //  4 Atlanta at Cleveland       -> Cleveland
+  'home',    //  5 Tennessee at Detroit       -> Detroit
+  'away',    //  6 Chicago at Miami           -> Chicago
+  'away',    //  7 Denver at NY Jets          -> Denver
+  'home',    //  8 Indianapolis at Philadelph.-> Philadelphia
+  'home',    //  9 Houston at Washington      -> WASHINGTON    (desvío)
+  'home',    // 10 Kansas City at Cincinnati  -> CINCINNATI    (desvío)
+  'home',    // 11 LA Chargers at Las Vegas   -> Las Vegas
+  'home',    // 12 NY Giants at Seattle       -> Seattle
+  'home',    // 13 LA Rams at San Francisco   -> San Francisco
+  'home',    // 14 Buffalo at Green Bay       -> GREEN BAY     (desvío)
+  'home',    // 15 Pittsburgh at Jacksonville -> Jacksonville
+];
+W14_PICKS.forEach(function(p,i){ weekPicks[14][i]=p; });
+tbUser[14]=39;         // desempate Pittsburgh at Jacksonville
+
+/* Arranca en la Semana 14 */
+curWeek=14;
 
 /* ══════════════════════════════════════════════════════
    MERCADO / CONSENSO DE ESPECIALISTAS — Semana 1 2026
@@ -2444,7 +2529,8 @@ function mkt(g){
           : curWeek===10 ? MARKET_W10
           : curWeek===11 ? MARKET_W11
           : curWeek===12 ? MARKET_W12
-          : curWeek===13 ? MARKET_W13 : null;
+          : curWeek===13 ? MARKET_W13
+          : curWeek===14 ? MARKET_W14 : null;
   return M ? (M[g.hc+'@'+g.ac]||null) : null;
 }
 
@@ -2455,6 +2541,12 @@ function mkt(g){
    del último partido de la semana (la casilla de tiebreaker).
    ══════════════════════════════════════════════════════ */
 const H2H={
+  'PIT@JAX':{
+    desc:'5 enfrentamientos 2017-2023 (temporada regular y playoffs) · Jacksonville 3-2 · totales a la baja',
+    tot:[39,87,36,30,30],
+    det:['oct-17 JAX 30-9','ene-18 playoff JAX 45-42','nov-18 PIT 20-16',
+         'nov-20 PIT 27-3','oct-23 JAX 20-10'],
+  },
   'DEN@KC':{
     desc:'10 enfrentamientos 2021-2025',
     tot:[31,52,62,51,27,33,30,38,41,33],
