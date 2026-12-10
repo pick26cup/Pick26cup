@@ -2421,38 +2421,42 @@ const W14_SCHEDULE=[
 ];
 W14_SCHEDULE.forEach(function(g){weekGames[14].push(g);});
 
-/* Líneas Semana 14 — VegasInsider, consenso al 8-dic-2026.
-   Las alertas salen del reporte oficial de lesiones de la NFL
-   y de los roundups del 7 y 8 de diciembre. */
+/* Líneas Semana 14 — VegasInsider, consenso del 9-dic-2026 6:07 pm.
+   Alertas del reporte oficial de lesiones de la NFL del miércoles
+   (el del jueves es el definitivo para los juegos del domingo).
+   Movimientos desde el 8-dic: DET 7.5 -> 9.5, SEA 7 -> 7.5,
+   CLE 3.5 -> 3, CHI 16.5 -> 15.5; totales abajo en CHI@MIA (-3),
+   PIT@JAX (-1) y ATL@CLE (-1). */
 const MARKET_W14={
-  'MIN@NE' :{sp:  4.5, ou:39.5, alerta:{txt:'Van Ginkel FUERA la temporada (hombro) · lidera MIN con 10 capturas', team:'MIN', tipo:'baja'},
-                                 note:'NE sigue sin Drake Maye (peroné); DeVito arranca y le ganó a Buffalo'},
-  'TB@BAL' :{sp: -2.5, ou:43.5},
-  'NO@CAR' :{sp: -5.5, ou:45.5},
-  'ATL@CLE':{sp: -3.5, ou:36.5, alerta:{txt:'Michael Penix FUERA (hombro izq.) · arranca Andy Dalton, 39 años', team:'ATL', tipo:'baja'},
-                                 note:'CLE pierde a Schwesinger (tibia y peroné) por la temporada'},
-  'TEN@DET':{sp: -7.5, ou:54.5, alerta:{txt:'Sewell FUERA ~6 semanas (MCL) y Gibbs en duda (tobillo)', team:'DET', tipo:'baja'}},
-  'CHI@MIA':{sp: 16.5, ou:43.5, note:'spread más grande de la semana'},
-  'DEN@NYJ':{sp:  3.0, ou:42.5},
-  'IND@PHI':{sp: -2.5, ou:41.5},
-  'HOU@WAS':{sp:  3.0, ou:44.5, alerta:{txt:'Jayden Daniels VUELVE · resonancia limpia, planea jugar', team:'WAS', tipo:'vuelve'}},
-  'KC@CIN' :{sp:  2.5, ou:47.5},
-  'LAC@LV' :{sp: -3.0, ou:43.5, note:'LAC eliminado y despidió a su coordinador ofensivo'},
-  'NYG@SEA':{sp: -7.0, ou:40.5, note:'SEA pierde al suplente Drew Lock (codo); Darnold arranca sano'},
-  'LAR@SF' :{sp: -5.5, ou:46.5, alerta:{txt:'Davante Adams FUERA · Myles Garrett SÍ juega, según McVay', team:'LAR', tipo:'baja'},
-                                 note:'SF sin CJ West (3-4 sem.) ni Mustapha (4-6 sem.)'},
-  'BUF@GB' :{sp:  2.5, ou:49.5},
-  'PIT@JAX':{sp: -6.5, ou:39.5, alerta:{txt:'Rico Dowdle sin definir (conmoción)', team:'PIT', tipo:'baja'},
-                                 note:'JAX firmó a J.K. Dobbins; dos bajas por conmoción'},
+  'MIN@NE' :{sp:  4.5, ou:39.5, alerta:{txt:'Van Ginkel y Rodgers FUERA, Cashman dudoso · MIN sin su líder en capturas', team:'MIN', tipo:'baja'},
+                                 note:'NE sin Drake Maye (peroné); DeVito arranca y Barmore vuelve a práctica completa'},
+  'TB@BAL' :{sp: -2.5, ou:43.5, note:'los dos golpeados: TB sin Godwin ni Winfield, BAL sin Bateman, Campbell ni Hendrickson'},
+  'NO@CAR' :{sp: -5.5, ou:45.5, alerta:{txt:'Shough y Kamara sin practicar · NO llega deshecho', team:'NO', tipo:'baja'}},
+  'ATL@CLE':{sp: -3.0, ou:35.5, alerta:{txt:'Michael Penix FUERA (hombro izq.) · arranca Andy Dalton, 39 años', team:'ATL', tipo:'baja'},
+                                 note:'CLE tampoco está entero: Jenkins, Howard, Graham y Judkins sin practicar'},
+  'TEN@DET':{sp: -9.5, ou:54.5, alerta:{txt:'Sewell FUERA (MCL) y Gibbs sin practicar · aun así la línea SUBIÓ a 9.5', team:'DET', tipo:'baja'}},
+  'CHI@MIA':{sp: 15.5, ou:40.5, note:'spread más grande de la semana; bajó de 16.5 y el total cayó 3 puntos'},
+  'DEN@NYJ':{sp:  3.0, ou:42.5, note:'Denver no reporta ninguna lesión'},
+  'IND@PHI':{sp: -2.5, ou:41.5, alerta:{txt:'PHI con 6 fuera y 7 limitados · cuatro esquineros tocados y Milton de QB', team:'PHI', tipo:'baja'}},
+  'HOU@WAS':{sp:  3.0, ou:44.5, note:'Daniels practicó limitado, pero WAS tiene 7 sin practicar: Diggs, Luvu, Cosmi, Robertson...'},
+  'KC@CIN' :{sp:  2.5, ou:47.5, alerta:{txt:'Joe Burrow practicó LIMITADO y Tee Higgins también · KC llega sano', team:'CIN', tipo:'baja'}},
+  'LAC@LV' :{sp: -3.0, ou:43.5, note:'ninguno de los dos reporta lesiones; LAC eliminado y sin coordinador ofensivo'},
+  'NYG@SEA':{sp: -7.5, ou:40.5, alerta:{txt:'Seattle no reporta NINGUNA lesión; NYG sin Skattebo y con Nabers limitado', team:'NYG', tipo:'baja'}},
+  'LAR@SF' :{sp: -5.5, ou:46.5, alerta:{txt:'Myles Garrett NO practicó, contra lo que dijo McVay · Adams y Kyren Williams tampoco', team:'LAR', tipo:'baja'},
+                                 note:'SF sin Deebo, Evans ni Puni; Purdy no aparece en el reporte'},
+  'BUF@GB' :{sp:  2.5, ou:49.5, alerta:{txt:'Dawkins y Rousseau FUERA · Buffalo pierde dos titulares', team:'BUF', tipo:'baja'},
+                                 note:'GB: Parsons y Jacobs limitados, Van Ness fuera'},
+  'PIT@JAX':{sp: -6.5, ou:38.5, note:'ninguno de los dos reporta lesiones · el total bajó de 39.5 a 38.5'},
 };
-
 /* ══════════════════════════════════════════════════════
    PICKS SEMANA 14 — los 15 con CINCO desvíos
-   Cinco porque la semana trae muchos juegos de 55-59%,
-   donde desviarse sale barato. Con la tasa de rivales
-   calibrada (0.15), 5 desvíos da 7.8% de ganar solo y
-   17.6% de ganar o empatar, contra 0.01% y 5.4% si se
-   marcan los 15 favoritos.
+   Revisados el 9-dic con el reporte oficial de lesiones.
+   Cambió uno respecto a la primera versión: sale Cincinnati
+   (Burrow practicó limitado) y entra Indianapolis, porque
+   Philadelphia llega con seis fuera y siete limitados.
+   La simulación prefiere 6 desvíos por medio punto, pero el
+   sexto sería justo Cincinnati y no se desvía hacia un equipo
+   cuyo quarterback está en duda.
    ══════════════════════════════════════════════════════ */
 const W14_PICKS=[
   'home',    //  1 Minnesota at New England   -> NEW ENGLAND   (desvío)
@@ -2462,9 +2466,9 @@ const W14_PICKS=[
   'home',    //  5 Tennessee at Detroit       -> Detroit
   'away',    //  6 Chicago at Miami           -> Chicago
   'away',    //  7 Denver at NY Jets          -> Denver
-  'home',    //  8 Indianapolis at Philadelph.-> Philadelphia
+  'away',    //  8 Indianapolis at Philadelph.-> INDIANAPOLIS  (desvío)
   'home',    //  9 Houston at Washington      -> WASHINGTON    (desvío)
-  'home',    // 10 Kansas City at Cincinnati  -> CINCINNATI    (desvío)
+  'away',    // 10 Kansas City at Cincinnati  -> Kansas City
   'home',    // 11 LA Chargers at Las Vegas   -> Las Vegas
   'home',    // 12 NY Giants at Seattle       -> Seattle
   'home',    // 13 LA Rams at San Francisco   -> San Francisco
