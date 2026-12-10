@@ -2421,7 +2421,11 @@ const W14_SCHEDULE=[
 ];
 W14_SCHEDULE.forEach(function(g){weekGames[14].push(g);});
 
-/* Líneas Semana 14 — VegasInsider, consenso del 9-dic-2026 6:07 pm.
+/* Líneas Semana 14 — VegasInsider, consenso del 10-dic-2026 5:19 pm.
+   Revisión del jueves: solo se movieron IND@PHI (PHI 2.5 -> 3, total
+   41.5 -> 42.5) y el total de TEN@DET (54.5 -> 53.5). Ningún pick
+   cambia: el orden de desvíos queda igual. Las designaciones
+   definitivas de los juegos del domingo salen el viernes.
    Alertas del reporte oficial de lesiones de la NFL del miércoles
    (el del jueves es el definitivo para los juegos del domingo).
    Movimientos desde el 8-dic: DET 7.5 -> 9.5, SEA 7 -> 7.5,
@@ -2434,10 +2438,11 @@ const MARKET_W14={
   'NO@CAR' :{sp: -5.5, ou:45.5, alerta:{txt:'Shough y Kamara sin practicar · NO llega deshecho', team:'NO', tipo:'baja'}},
   'ATL@CLE':{sp: -3.0, ou:35.5, alerta:{txt:'Michael Penix FUERA (hombro izq.) · arranca Andy Dalton, 39 años', team:'ATL', tipo:'baja'},
                                  note:'CLE tampoco está entero: Jenkins, Howard, Graham y Judkins sin practicar'},
-  'TEN@DET':{sp: -9.5, ou:54.5, alerta:{txt:'Sewell FUERA (MCL) y Gibbs sin practicar · aun así la línea SUBIÓ a 9.5', team:'DET', tipo:'baja'}},
+  'TEN@DET':{sp: -9.5, ou:53.5, alerta:{txt:'Sewell FUERA (MCL) y Gibbs sin practicar · aun así la línea SUBIÓ a 9.5', team:'DET', tipo:'baja'}},
   'CHI@MIA':{sp: 15.5, ou:40.5, note:'spread más grande de la semana; bajó de 16.5 y el total cayó 3 puntos'},
   'DEN@NYJ':{sp:  3.0, ou:42.5, note:'Denver no reporta ninguna lesión'},
-  'IND@PHI':{sp: -2.5, ou:41.5, alerta:{txt:'PHI con 6 fuera y 7 limitados · cuatro esquineros tocados y Milton de QB', team:'PHI', tipo:'baja'}},
+  'IND@PHI':{sp: -3.0, ou:42.5, alerta:{txt:'PHI con 6 fuera y 7 limitados · cuatro esquineros tocados y Milton de QB', team:'PHI', tipo:'baja'},
+                                 note:'el mercado se movió HACIA Philadelphia (2.5 -> 3) pese a la lista de lesionados'},
   'HOU@WAS':{sp:  3.0, ou:44.5, note:'Daniels practicó limitado, pero WAS tiene 7 sin practicar: Diggs, Luvu, Cosmi, Robertson...'},
   'KC@CIN' :{sp:  2.5, ou:47.5, alerta:{txt:'Joe Burrow practicó LIMITADO y Tee Higgins también · KC llega sano', team:'CIN', tipo:'baja'}},
   'LAC@LV' :{sp: -3.0, ou:43.5, note:'ninguno de los dos reporta lesiones; LAC eliminado y sin coordinador ofensivo'},
